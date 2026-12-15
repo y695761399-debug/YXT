@@ -1,6 +1,6 @@
 # YXT Skills
 
-本仓库收录两个开源项目的 skill：
+本仓库收录以下开源项目的 skill（小仓库完整复制，大仓库使用 Git 子模块引用）：
 
 ## MathModelAgent skills
 
@@ -14,3 +14,27 @@
 - 位置：`paper-orchestra/`
 - 内容：上游仓库内容原样保留，并在根目录新增 `SKILL.md` 作为 agent skill 入口，用于自动完成研究论文的大纲、文献综述、分节写作、润色和绘图流程。
 - 许可：Apache-2.0（见 `paper-orchestra/LICENSE`）。
+
+## guizang-ppt-skill
+
+- 来源：https://github.com/y695761399-debug/guizang-ppt-skill（fork 自 op7418/guizang-ppt-skill，提交 `93d21bf4a73a851907a6eb00acbf30618236667a`）
+- 位置：`skills/guizang-ppt-skill/`
+- 内容：原样完整保留上游仓库文件，原有根目录 `SKILL.md` 未改动；新增 `USAGE.md` 记录来源和收录信息。
+
+## LKY_OfficeTools
+
+- 来源：https://github.com/y695761399-debug/LKY_OfficeTools（fork 自 OdysseusYuan/LKY_OfficeTools，提交 `6f9a1bd471918f3310e6be4a6d7f42d0d6e467cf`）
+- 位置：`skills/LKY_OfficeTools/`
+- 内容：完整保留上游仓库源码、资源、README 和 LICENSE；新增根目录 `SKILL.md` 作为 agent skill 入口。
+
+## MathModel
+
+- 来源：https://github.com/y695761399-debug/MathModel（fork 自 zhanwen/MathModel，分支 `master`）
+- 位置：Git 子模块 `submodules/MathModel/`；skill 入口：`skills/MathModel/SKILL.md`
+- 说明：上游仓库约 3.9 GB，未直接复制进 YXT。首次使用请执行 `git submodule update --init --depth 1 submodules/MathModel`。
+
+## ppt-master
+
+- 来源：https://github.com/y695761399-debug/ppt-master（fork 自 hugohe3/ppt-master，分支 `main`）
+- 位置：Git 子模块 `submodules/ppt-master/`；skill 入口：`skills/ppt-master/SKILL.md`
+- 说明：上游仓库约 77 MB、13,000+ 个文件，未直接复制进 YXT；完整工作流位于子模块 `skills/ppt-master/SKILL.md`。首次使用请执行 `git submodule update --init --depth 1 submodules/ppt-master`。

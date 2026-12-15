@@ -1,0 +1,8 @@
+[submodule "submodules/MathModel"]
+	path = submodules/MathModel
+	url = https://github.com/y695761399-debug/MathModel.git
+	branch = master
+[submodule "submodules/ppt-master"]
+	path = submodules/ppt-master
+	url = https://github.com/y695761399-debug/ppt-master.git
+	branch = main
