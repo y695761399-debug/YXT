@@ -38,3 +38,17 @@
 - 来源：https://github.com/y695761399-debug/ppt-master（fork 自 hugohe3/ppt-master，分支 `main`）
 - 位置：Git 子模块 `submodules/ppt-master/`；skill 入口：`skills/ppt-master/SKILL.md`
 - 说明：上游仓库约 77 MB、13,000+ 个文件，未直接复制进 YXT；完整工作流位于子模块 `skills/ppt-master/SKILL.md`。首次使用请执行 `git submodule update --init --depth 1 submodules/ppt-master`。
+
+## dsh-tool-obsidian-vault
+
+- 来源：https://github.com/Elervi/dsh-tool-obsidian-vault（提交 `0a4eac527aa59177a6c29b89a65e955f8ca19a59`）
+- 位置：`skills/dsh-tool-obsidian-vault/`
+- 内容：原样完整保留上游仓库文件（不含 `.git`）；新增 `USAGE.md` 记录来源和使用说明。为 DSH 提供 20 个 `vault_*` 工具，使 Agent 可读写本地 Obsidian 库。
+- 许可：MIT（见目录内 `LICENSE`）。
+
+## obsidian-dsh-dock
+
+- 来源：https://github.com/Elervi/obsidian-dsh-dock（提交 `31a4ccdca66e2b79f184b7eca2fc3091410f4184`）
+- 位置：`skills/obsidian-dsh-dock/`
+- 内容：原样完整保留上游仓库文件（不含 `.git`）；新增 `USAGE.md` 记录来源和使用说明。Obsidian 插件，在右侧边栏内嵌 DSH Web UI，并向 Agent 注入当前 Obsidian 库路径。
+- 许可：MIT（见目录内 `LICENSE`）。
