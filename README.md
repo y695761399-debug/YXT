@@ -1,6 +1,6 @@
 # YXT Skills
 
-本仓库收录以下开源项目的 skill（小仓库完整复制，大仓库使用 Git 子模块引用）：
+本仓库收录以下开源项目与自建 skill（小仓库完整复制，大仓库使用 Git 子模块引用）：
 
 ## MathModelAgent skills
 
@@ -52,3 +52,9 @@
 - 位置：`skills/obsidian-dsh-dock/`
 - 内容：原样完整保留上游仓库文件（不含 `.git`）；新增 `USAGE.md` 记录来源和使用说明。Obsidian 插件，在右侧边栏内嵌 DSH Web UI，并向 Agent 注入当前 Obsidian 库路径。
 - 许可：MIT（见目录内 `LICENSE`）。
+
+## gaoshu-question-bank
+
+- 来源：本机自建 skill（2026-12），非上游仓库。
+- 位置：`skills/gaoshu-question-bank/`
+- 内容：高职高专 / 专升本高等数学题库与组卷助手，含工作流 `SKILL.md`、知识点清单、组卷清单示例、`scripts/make_paper.py`（生成 Word 试卷与参考答案）。配套 Obsidian 高数题库位于本机 `E:\AI\高数题库\高数`。

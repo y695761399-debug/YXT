@@ -1,0 +1,22 @@
+{
+  "title": "高职高专《高等数学》单元测验",
+  "subtitle": "示例：第一章 函数、极限与连续",
+  "duration": "45 分钟",
+  "total_score": 100,
+  "sections": [
+    {
+      "name": "一、选择题",
+      "label": "一",
+      "instruction": "本大题共 1 小题，每小题 5 分，共 5 分。",
+      "questions": [
+        {
+          "id": "例-极限-001",
+          "score": 5,
+          "body": "求极限 lim(x→0) (sin 3x)/(2x) 的值为（　　）。\n\nA. 1/2　　B. 2/3　　C. 3/2　　D. 3",
+          "answer": "C（3/2）",
+          "solution": "利用重要极限 lim(u→0) sin u/u = 1：\nlim(x→0) (sin 3x)/(2x) = (3/2)·lim(x→0) (sin 3x)/(3x) = 3/2。"
+        }
+      ]
+    }
+  ]
+}
